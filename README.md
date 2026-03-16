@@ -1,0 +1,1 @@
+# speed-maths-cs-excercise
